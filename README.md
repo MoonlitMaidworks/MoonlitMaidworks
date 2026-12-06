@@ -4,6 +4,8 @@ A small hobby studio: one builder and his AI maid team, made with Grok.
 
 These are personal projects. The games and apps stay private. This repo is only a public showcase — a README, screenshots, and short clips — so you can see what we’ve been building.
 
+**Full source is available on request.** The code for these projects is private, and I’m happy to share it with the Grok for Builders review team on request.
+
 ---
 
 ## Elise OS
