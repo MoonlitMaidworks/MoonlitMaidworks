@@ -31,17 +31,17 @@ A phone workout game in progress. Iris writes each week’s training and meal pl
 
 New in 0.5.0: each week’s art, voices, story, bosses, and shop items can arrive as a small content pack over Wi-Fi, so new content needs no reinstall. A reworked, more active boss fight is on the planning list.
 
-**Tech:** Godot 4.7, portrait, Android. Screens include Train, Meals, Logs, Shop, Wardrobe, Boss, and Story. The only network use is a quiet sync that sends finished-day logs to a private store and brings back new week plans and content packs; packs are Wi-Fi only by default, split into small parts, and checksum-verified before they are mounted at the next launch.
+**Tech:** Godot 4.7, portrait, Android. Screens include Train, Meals, Logs, Shop, Wardrobe, Boss, and Story. The only network use is a quiet sync that sends finished-day logs to Iris and brings back new week plans and content packs; packs are Wi-Fi only by default, split into small parts, and checksum-verified before they are mounted at the next launch.
 
 ![Iris home screen (sample data)](media/iris-home.png)
 ![Iris training screen with a looping exercise demo and per-set logging (sample data)](media/iris-train.png)
-![Iris weekly boss](media/iris-boss.png)
+![Iris weekly boss (sample data)](media/iris-boss.png)
 
 ---
 
 ## Mira's Study Dungeon
 
-A phone study app for an electronics certification exam (the CETa), built for one learner and coached by Mira, the studio’s tutor maid. Mira plans the 26-day course, and the app lays it out across five tabs: Today, Plan, Review, Cards, and Progress. Lessons have reading sections, worked examples, and practice problems. Self-grading quizzes turn missed questions into weak-spot reviews, and a Leitner-box flashcard deck brings each card back when it is due. There are light and dark themes. Results are sent to Mira through a signed webhook, so she can check progress and adjust the plan. New lessons, practice sets, and flashcards arrive over Wi-Fi from a private GitHub repository, with no reinstall.
+A phone study app for an electronics certification exam (the CETa), built for one learner and coached by Mira, the studio’s tutor maid. Mira plans the course, and the app lays it out across five tabs: Today, Plan, Review, Cards, and Progress. Lessons have reading sections, worked examples, and practice problems. Self-grading quizzes turn missed questions into weak-spot reviews, and a Leitner-box flashcard deck brings each card back when it is due. There are light and dark themes. Results are sent to Mira through a signed webhook, so she can check progress and adjust the plan. New lessons, practice sets, and flashcards arrive over Wi-Fi, with no reinstall.
 
 **Tech:** Godot 4.7, portrait, Android. Content is plain JSON that the app validates and checksum-verifies before use; progress is saved on the phone, and webhook messages are signed with HMAC-SHA256.
 
