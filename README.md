@@ -39,15 +39,15 @@ New in 0.5.0: each week’s art, voices, story, bosses, and shop items can arriv
 
 ---
 
-## Mira's Study Dungeon
+## Mira's CETa Study App
 
 A phone study app for an electronics certification exam (the CETa), built for one learner and coached by Mira, the studio’s tutor maid. Mira plans the course, and the app lays it out across five tabs: Today, Plan, Review, Cards, and Progress. Lessons have reading sections, worked examples, and practice problems. Self-grading quizzes turn missed questions into weak-spot reviews, and a Leitner-box flashcard deck brings each card back when it is due. There are light and dark themes. Results are sent to Mira through a signed webhook, so she can check progress and adjust the plan. New lessons, practice sets, and flashcards arrive over Wi-Fi, with no reinstall.
 
 **Tech:** Godot 4.7, portrait, Android. Content is plain JSON that the app validates and checksum-verifies before use; progress is saved on the phone, and webhook messages are signed with HMAC-SHA256.
 
-![Mira's Study Dungeon Today tab, dark theme (demo data)](media/mira-today.png)
-![Mira's Study Dungeon lesson with a worked example (demo data)](media/mira-lesson.png)
-![Mira's Study Dungeon flashcard decks (demo data)](media/mira-cards.png)
+![Mira's CETa Study App Today tab, dark theme (demo data)](media/mira-today.png)
+![Mira's CETa Study App lesson with a worked example (demo data)](media/mira-lesson.png)
+![Mira's CETa Study App flashcard decks (demo data)](media/mira-cards.png)
 
 ---
 
