@@ -27,9 +27,9 @@ A local, offline personal-discipline PWA. It is a quiet daily companion: habits,
 
 ## Iris's Training Adventure
 
-A phone workout game in progress. Iris writes each week’s training and meal plan; you log the real session on the phone, one row per set, with looping exercise demos, rest countdowns, and timers; finished days become XP and gold. Around that loop sit a shop and wardrobe, an adventurer rank, short voiced daily story scenes, and a Saturday boss fight up a goblin ladder (Scout, Brute, Chief, Tide-Shaman), so the workout is still the point, just more fun. Painted 2D figures of Iris and a few fellow maids appear on the home screen and in the story.
+A phone workout game in progress. Iris writes each week’s training and meal plan; you log the real session on the phone, one row per set, with looping exercise demos, form cues, built-in exercise substitutes, rest countdowns, and timers. Finished days record personal bests and quick effort/energy check-ins, turning real workouts into XP and gold. Around that loop sit a shop and wardrobe, an adventurer rank, short voiced daily story scenes, and a Saturday boss fight up a goblin ladder (Scout, Brute, Chief, Tide-Shaman), so the workout is still the point, just more fun. Painted 2D figures of Iris and a few fellow maids appear on the home screen and in the story.
 
-New in 0.5.0: each week’s art, voices, story, bosses, and shop items can arrive as a small content pack over Wi-Fi, so new content needs no reinstall. A reworked, more active boss fight is on the planning list.
+New in 0.5.x: two-way wireless sync is live—finished-day logs flow back to Iris automatically so upcoming weeks can adapt to real performance, and each week’s updated plans, art, voices, story, bosses, and shop items can arrive over Wi-Fi as small content packs with no reinstall. A reworked, more active boss fight is on the planning list.
 
 **Tech:** Godot 4.7, portrait, Android. Screens include Train, Meals, Logs, Shop, Wardrobe, Boss, and Story. The only network use is a quiet sync that sends finished-day logs to Iris and brings back new week plans and content packs; packs are Wi-Fi only by default, split into small parts, and checksum-verified before they are mounted at the next launch.
 
@@ -41,9 +41,9 @@ New in 0.5.0: each week’s art, voices, story, bosses, and shop items can arriv
 
 ## Mira's CETa Study App
 
-A phone study app for an electronics certification exam (the CETa), built for one learner and coached by Mira, the studio’s tutor maid. Mira plans the course, and the app lays it out across five tabs: Today, Plan, Review, Cards, and Progress. Lessons have reading sections, worked examples, and practice problems. Self-grading quizzes turn missed questions into weak-spot reviews, and a Leitner-box flashcard deck brings each card back when it is due. There are light and dark themes. Results are sent to Mira through a signed webhook, so she can check progress and adjust the plan. New lessons, practice sets, and flashcards arrive over Wi-Fi, with no reinstall.
+A phone study app for an electronics certification exam (the CETa), built for one learner and coached by Mira, the studio’s tutor maid. Mira plans the 20-lesson course, and the app lays it out across five tabs: Today, Plan, Review, Cards, and Progress. Lessons include reading sections with quick recaps, worked examples, and practice problems. Self-grading quizzes turn missed questions into weak-spot reviews, a Leitner-box flashcard deck brings each card back when it is due, and full-length timed practice exams (100 questions, 120-minute countdown with auto-submit, scored against an 80% practice bar alongside the real 75% pass mark) simulate exam day. There are light and dark themes. Results are sent to Mira through an authenticated webhook, so she can check progress and adjust the plan. New lessons, practice sets, and flashcards arrive over Wi-Fi, with no reinstall.
 
-**Tech:** Godot 4.7, portrait, Android. Content is plain JSON that the app validates and checksum-verifies before use; progress is saved on the phone, and webhook messages are signed with HMAC-SHA256.
+**Tech:** Godot 4.7, portrait, Android. Content is plain JSON that the app validates and checksum-verifies before use; progress is saved on the phone, and webhook messages are authenticated with a Bearer token.
 
 ![Mira's CETa Study App Today tab, dark theme (demo data)](media/mira-today.png)
 ![Mira's CETa Study App lesson with a worked example (demo data)](media/mira-lesson.png)
@@ -53,7 +53,7 @@ A phone study app for an electronics certification exam (the CETa), built for on
 
 ## Team Tracker
 
-A local, offline roster PWA for a small company team. It keeps people, job titles, training, recognition, time off, and performance-review dates in one place, with due-date reminders, printable summaries, and JSON export/import. Data stays in the browser on the builder’s machine.
+A local, offline roster and planning PWA for a small company team. It keeps current and incoming staff, role-based onboarding roadmaps, career-development checklists, recognition, time off, business travel, and performance-review dates in one place, with automatic target timelines, due-date reminders, printable summaries, and JSON export/import. Includes an interactive planning calendar that auto-populates from individual schedules, supports customizable rotating shift/on-call groups with conflict alerts, highlights multi-day off-site or travel blocks, and tracks federal holidays automatically. Data stays in the browser on the builder’s machine.
 
 **Tech:** HTML, CSS, and vanilla JavaScript, installed as a Progressive Web App.
 
@@ -66,9 +66,9 @@ A local, offline roster PWA for a small company team. It keeps people, job title
 
 ## Elise Survivors
 
-A Vampire Survivors–style action roguelike, separate from EliseQuest and fully playable offline. You steer Elise through a haunted manor, weapons attack automatically, and level-ups pause the run for a three-card draft of weapon upgrades, passives, or new arms. Between runs, a manor hub holds talents, gear, and an unlockable maid roster. The campaign is built as nine floors, each with its own setting, elites, and costume bosses, plus original music and story.
+A Vampire Survivors–style action roguelike, separate from EliseQuest and fully playable offline. You steer Elise through a haunted manor, weapons attack automatically, and level-ups pause the run for a three-card draft of weapon upgrades, passives, or new arms. Between runs, a manor hub holds talents, outfits, lore, and an unlockable nine-maid roster. The campaign is built as nine floors, each with its own setting, elites, and costume bosses, plus original music and story.
 
-Recent updates: the nine-floor campaign is now feature-complete through Phase 3, with illustrated story stills across all nine floors, a 74-beat Ending Runway Finale of 74 full-color illustrations and 162 voiced lines, a full balance pass across skills, talents, gear, and meta upgrades, and 53/53 automated headless test suites passing.
+Recent updates: the nine-floor campaign is now feature-complete through Phase 3, with normal and Halloween outfits for the full nine-maid roster, illustrated story stills, 173 voiced campaign story and narration clips, and collectible enemy and boss lore books across all nine floors, a 74-beat Ending Runway Finale of 74 full-color illustrations and 162 voiced lines, a save-safe balance pass across helper assists, cooldowns, rerolls, and in-run gear scaling, and 53/53 automated headless test suites passing.
 
 **Tech:** Godot 4.7 (GL Compatibility), desktop and Android, landscape. Touch joystick and a maid-assist burst for phone play.
 
@@ -84,7 +84,7 @@ Recent updates: the nine-floor campaign is now feature-complete through Phase 3,
 
 An HD-2D style RPG, the studio’s longest-running game. You explore a manor and the lands around it, talk with a large cast, and fight in turn-based battles whose numbers were tuned in a classic JRPG style. The game has a bestiary, character outfits, story stills, and original music. A touch-friendly Android build is the usual way to play.
 
-Recent updates: fifteen new non-combat NPCs with their own side quests and quest log, a locked optional grotto behind a boss, level scaling for its optional bosses, two new outfits, cut-in art with sound effects for all 39 skills, a D-pad for phone menus, and many new story stills. In v0.2.2, full cast voice acting is complete and wired live across the game, with 4,633 character voice lines across 415 scenes, alongside 22 new bespoke camp rest-talk illustrated stills, dialogue polish, and all 39 skill cut-ins with sound effects verified live.
+Recent updates: fifteen new non-combat NPCs with their own side quests and quest log, a locked optional grotto behind a boss, level scaling for its optional bosses, two new outfits, a D-pad for phone menus, and many new story stills. In v0.2.2, full cast voice acting is complete and wired live across the game, with 4,633 character voice lines across 415 scenes, alongside 22 new bespoke camp rest-talk illustrated stills, dialogue polish, and all 39 skill cut-ins with sound effects verified live.
 
 **Tech:** Godot 4.7 (Forward Plus), 1280×720, desktop and Android, with touch controls and a text-size setting on the phone.
 
