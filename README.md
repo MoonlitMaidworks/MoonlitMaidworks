@@ -10,7 +10,7 @@ These are personal projects. The games and apps stay private. This repo is only 
 
 ## Elise OS
 
-A local, offline personal-discipline PWA. It is a quiet daily companion: habits, morning intentions, a private journal with moods, a weekly schedule, a finance ledger, monthly reflections, simple progress stats, and a character gallery. The interface is warm and character-led, with a maid-themed voice and export/import so data stays on the builder’s own machine. Nothing is hosted on the public web.
+A local, offline personal-discipline PWA. It is a quiet daily companion: habits, morning intentions, a private journal with moods, a weekly schedule, a finance ledger, monthly reflections, simple progress stats, a character gallery, and Travels & Memories. Places I’ve Been tracks places driven, flown, or sailed, with mode filters and search. Old Memories is organized by era, place, or people. Both are stored locally and included in JSON export/import. The interface is warm and character-led, with a maid-themed voice and export/import so data stays on the builder’s own machine. Nothing is hosted on the public web.
 
 **Tech:** HTML, CSS, and vanilla JavaScript, installed as a Progressive Web App (service worker, offline cache). All entries live in the browser’s local storage.
 
@@ -68,6 +68,8 @@ A local, offline roster PWA for a small company team. It keeps people, job title
 
 A Vampire Survivors–style action roguelike, separate from EliseQuest and fully playable offline. You steer Elise through a haunted manor, weapons attack automatically, and level-ups pause the run for a three-card draft of weapon upgrades, passives, or new arms. Between runs, a manor hub holds talents, gear, and an unlockable maid roster. The campaign is built as nine floors, each with its own setting, elites, and costume bosses, plus original music and story.
 
+Recent updates: the nine-floor campaign is now feature-complete through Phase 3, with illustrated story stills across all nine floors, a 74-beat Ending Runway Finale of 74 full-color illustrations and 162 voiced lines, a full balance pass across skills, talents, gear, and meta upgrades, and 53/53 automated headless test suites passing.
+
 **Tech:** Godot 4.7 (GL Compatibility), desktop and Android, landscape. Touch joystick and a maid-assist burst for phone play.
 
 ![Elise Survivors in a run](media/elise-survivors-run.png)
@@ -82,7 +84,7 @@ A Vampire Survivors–style action roguelike, separate from EliseQuest and fully
 
 An HD-2D style RPG, the studio’s longest-running game. You explore a manor and the lands around it, talk with a large cast, and fight in turn-based battles whose numbers were tuned in a classic JRPG style. The game has a bestiary, character outfits, story stills, and original music. A touch-friendly Android build is the usual way to play.
 
-Recent updates: fifteen new non-combat NPCs with their own side quests and quest log, a locked optional grotto behind a boss, level scaling for its optional bosses, two new outfits, cut-in art with sound effects for all 39 skills, a D-pad for phone menus, and many new story stills. Character voices for the cast are in production.
+Recent updates: fifteen new non-combat NPCs with their own side quests and quest log, a locked optional grotto behind a boss, level scaling for its optional bosses, two new outfits, cut-in art with sound effects for all 39 skills, a D-pad for phone menus, and many new story stills. In v0.2.2, full cast voice acting is complete and wired live across the game, with 4,633 character voice lines across 415 scenes, alongside 22 new bespoke camp rest-talk illustrated stills, dialogue polish, and all 39 skill cut-ins with sound effects verified live.
 
 **Tech:** Godot 4.7 (Forward Plus), 1280×720, desktop and Android, with touch controls and a text-size setting on the phone.
 
