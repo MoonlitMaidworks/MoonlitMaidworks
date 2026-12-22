@@ -55,7 +55,7 @@ A local, offline personal-discipline PWA. It is a quiet daily companion: habits,
 
 **A phone workout game where real sets become XP and gold, with weekly plans, voiced story scenes, and a Saturday goblin boss fight.**
 
-![Iris home screen (sample data)](media/iris-home.png)
+![Iris's Training Adventure demo: home screen, per-set logging, and weekly boss (sample data)](media/iris-training-demo.gif)
 
 **Tech:** Godot 4.7, portrait, Android. Screens include Train, Meals, Logs, Shop, Wardrobe, Boss, and Story. The only network use is a quiet sync that sends finished-day logs to Iris and brings back new week plans and content packs; packs are Wi-Fi only by default, split into small parts, and checksum-verified before they are mounted at the next launch.
 
@@ -71,6 +71,7 @@ New in 0.5.x: two-way wireless sync is live—finished-day logs flow back to Iri
 <details>
 <summary>More screenshots</summary>
 
+![Iris home screen (sample data)](media/iris-home.png)
 ![Iris training screen with a looping exercise demo and per-set logging (sample data)](media/iris-train.png)
 ![Iris weekly boss (sample data)](media/iris-boss.png)
 
@@ -82,7 +83,7 @@ New in 0.5.x: two-way wireless sync is live—finished-day logs flow back to Iri
 
 **A 20-lesson CETa study app with Leitner flashcards and 100-question timed practice exams, coached by Mira.**
 
-![Mira's CETa Study App Today tab, dark theme (demo data)](media/mira-today.png)
+![Mira's CETa Study App demo: Today, Cards, Plan, and Progress tabs (demo data)](media/mira-ceta-study-demo.gif)
 
 **Tech:** Godot 4.7, portrait, Android. Content is plain JSON that the app validates and checksum-verifies before use; progress is saved on the phone, and webhook messages are authenticated with a Bearer token.
 
@@ -96,6 +97,7 @@ A phone study app for an electronics certification exam (the CETa), built for on
 <details>
 <summary>More screenshots</summary>
 
+![Mira's CETa Study App Today tab, dark theme (demo data)](media/mira-today.png)
 ![Mira's CETa Study App lesson with a worked example (demo data)](media/mira-lesson.png)
 ![Mira's CETa Study App flashcard decks (demo data)](media/mira-cards.png)
 
@@ -107,7 +109,7 @@ A phone study app for an electronics certification exam (the CETa), built for on
 
 **An offline roster and planning PWA for a small company team, with onboarding roadmaps, a planning calendar, and JSON export/import.**
 
-![Team Tracker overview on desktop](media/team-tracker-overview-desktop.png)
+![Team Tracker demo: team overview and a staff record (demo data)](media/team-tracker-demo.gif)
 
 **Tech:** HTML, CSS, and vanilla JavaScript, installed as a Progressive Web App.
 
@@ -121,6 +123,7 @@ A local, offline roster and planning PWA for a small company team. It keeps curr
 <details>
 <summary>More screenshots</summary>
 
+![Team Tracker overview on desktop](media/team-tracker-overview-desktop.png)
 ![Team Tracker overview](media/team-tracker-overview.png)
 ![Team Tracker record (demo data)](media/team-tracker-record.png)
 ![Team Tracker record on desktop](media/team-tracker-record-desktop.png)
@@ -133,7 +136,7 @@ A local, offline roster and planning PWA for a small company team. It keeps curr
 
 **A fully offline action roguelike through a haunted manor, with a nine-floor campaign, a nine-maid roster, and 53/53 automated tests passing.**
 
-![Elise Survivors in a run](media/elise-survivors-run.png)
+![Elise Survivors demo: a manor run, then a three-card skill draft](media/elise-survivors-demo.gif)
 
 **Tech:** Godot 4.7 (GL Compatibility), desktop and Android, landscape. Touch joystick and a maid-assist burst for phone play.
 
@@ -149,6 +152,7 @@ Recent updates: the nine-floor campaign is now feature-complete through Phase 3,
 <details>
 <summary>More screenshots</summary>
 
+![Elise Survivors in a run](media/elise-survivors-run.png)
 ![Elise Survivors level-up cards](media/elise-survivors-levelup.png)
 ![Elise Survivors manor maid roster](media/elise-survivors-manor.png)
 ![Elise Survivors talent tree](media/elise-survivors-talents.png)
