@@ -2,7 +2,7 @@
 
 A small hobby studio: one builder and his AI maid team, made with Grok.
 
-These are personal projects. The games and apps stay private. This repo is only a public showcase — a README, screenshots, and short clips — so you can see what we’ve been building.
+These are personal projects. Most games and apps stay private, while sanitized sample templates like Moonlit Reader are published as separate public repos. This repo is only a public showcase — a README, screenshots, and short clips — so you can see what we’ve been building.
 
 **Full source is available on request.** The code for these projects is private, and I’m happy to share it with the Grok for Builders review team on request.
 
@@ -212,4 +212,4 @@ In personal use, this reader engine has powered about 735 pages across 4 illustr
 
 ## About this repo
 
-Source code and project files are private. What you see here is a curated look at work in progress, captured from blank or demo data so nothing personal is shown. Built as evenings-and-weekends hobby projects with Grok.
+Most source code and project files stay private, with select sanitized sample templates published separately. What you see here is a curated look at work in progress, captured from blank or demo data so nothing personal is shown. Built as evenings-and-weekends hobby projects with Grok.
