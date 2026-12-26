@@ -14,7 +14,7 @@ These are personal projects. Most games and apps stay private, while sanitized s
 | [Iris's Training Adventure](#iriss-training-adventure) | Phone Workout Game | Godot 4.7, Android | 0.5.x two-way wireless sync |
 | [Mira's CETa Study App](#miras-ceta-study-app) | Phone Study App | Godot 4.7, Android | 20-lesson course and 100-question timed exams |
 | [Team Tracker](#team-tracker) | Team Planning PWA | HTML, CSS, and JavaScript PWA | Offline roster and planning calendar |
-| [Moonlit Reader](#moonlit-reader) | Illustrated Android Book Reader | Godot 4.7, Android | Offline-first engine with public source and a two-chapter demo |
+| [Moonlit Reader](#moonlit-reader) | Illustrated Android Book Reader | Godot 4.7, Android | 9-screen reader and two-way reader–writer companion with public source |
 
 ## How We Build with Grok
 
@@ -193,7 +193,7 @@ Recent updates: fifteen new non-combat NPCs with their own side quests and quest
 
 ## Moonlit Reader
 
-**An offline-first, illustrated Android book reader built in Godot 4.7, with its reader engine and architecture published as public source.**
+**An offline-first, illustrated Android book reader and two-way reader–writer companion, built in Godot 4.7, with its reader engine and architecture published as public source.**
 
 **Source:** [MoonlitMaidworks/moonlit-reader](https://github.com/MoonlitMaidworks/moonlit-reader)
 
@@ -202,7 +202,7 @@ Recent updates: fifteen new non-combat NPCs with their own side quests and quest
 <details>
 <summary>Features and updates</summary>
 
-An offline bookshelf restores the exact chapter and scroll position across restarts. Typography uses the bundled Literata serif, with quick font sizing and Dark, Warm Paper, and Light themes. Inline illustrations open in a fullscreen pinch-and-pan viewer that returns to the same reading line. A spoiler-safe cast peek shows character notes only once their first chapter is reached, and margin notes are queued offline with retry-safe upload when sync is configured. Optional Wi-Fi content sync stays off unless a local build-time token is supplied, and a headless Godot suite checks the reader end to end.
+Moonlit Reader is more than a reading app: it is a full reader plus a two-way companion that connects readers and the writer. It spans **9 screens and overlays**: an animated splash screen, a library shelf with progress bars and "Updated" changelogs, the Literata book reader, a chapter jump drawer, a spoiler-safe **Cast Peek**, a pinch-and-pan **illustration zoom** viewer, a passage-note composer, an Author Questions panel, and settings. **Over-the-air sync** delivers new volumes, text corrections, cast lists, author questions, and only the changed illustrations, each SHA-256 checked, without reinstalling the app and without losing the reader's place. The **two-way reader–writer note loop** lets readers tap any paragraph to quote it and leave an edit or reading note, queued offline and uploaded when sync is configured, while the writer pushes questions and updates back. Optional Wi-Fi sync stays off unless a local build-time token is supplied, and a headless Godot suite checks the reader end to end.
 
 In personal use, this reader engine has powered about 735 pages across 4 illustrated volumes (40 chapters and 160 full-page plates).
 
