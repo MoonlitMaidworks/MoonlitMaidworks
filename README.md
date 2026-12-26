@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/moonlitmaidworks-banner.png" alt="MoonlitMaidworks" width="560">
+</p>
+
 # MoonlitMaidworks
 
 A small hobby studio: one builder and his AI maid team, made with Grok.
@@ -213,3 +217,7 @@ In personal use, this reader engine has powered about 735 pages across 4 illustr
 ## About this repo
 
 Most source code and project files stay private, with select sanitized sample templates published separately. What you see here is a curated look at work in progress, captured from blank or demo data so nothing personal is shown. Built as evenings-and-weekends hobby projects with Grok.
+
+---
+
+© MoonlitMaidworks — Showcase media and templates are original MoonlitMaidworks works.
