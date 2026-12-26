@@ -14,6 +14,7 @@ These are personal projects. The games and apps stay private. This repo is only 
 | [Iris's Training Adventure](#iriss-training-adventure) | Phone Workout Game | Godot 4.7, Android | 0.5.x two-way wireless sync |
 | [Mira's CETa Study App](#miras-ceta-study-app) | Phone Study App | Godot 4.7, Android | 20-lesson course and 100-question timed exams |
 | [Team Tracker](#team-tracker) | Team Planning PWA | HTML, CSS, and JavaScript PWA | Offline roster and planning calendar |
+| [Moonlit Reader](#moonlit-reader) | Illustrated Android Book Reader | Godot 4.7, Android | Offline-first engine with public source and a two-chapter demo |
 
 ## How We Build with Grok
 
@@ -185,6 +186,25 @@ Recent updates: fifteen new non-combat NPCs with their own side quests and quest
 ![EliseQuest: Elise on the manor front path, hedges and facade behind her](media/elisequest-manor.png)
 ![EliseQuest: turn-based battle against a Bandit, with command menu and HP](media/elisequest-battle.png)
 ![EliseQuest: short combat clip, Elise in her maid outfit using Polite Strike and Maid's Care against a Bandit](media/elisequest-combat.gif)
+
+</details>
+
+---
+
+## Moonlit Reader
+
+**An offline-first, illustrated Android book reader built in Godot 4.7, with its reader engine and architecture published as public source.**
+
+**Source:** [MoonlitMaidworks/moonlit-reader](https://github.com/MoonlitMaidworks/moonlit-reader)
+
+**Tech:** Godot 4.7, portrait, Android. The public repository holds the reader engine, a short architecture overview, and a two-chapter demo volume, *The Clockwork Observatory*, with placeholder art and demo text only.
+
+<details>
+<summary>Features and updates</summary>
+
+An offline bookshelf restores the exact chapter and scroll position across restarts. Typography uses the bundled Literata serif, with quick font sizing and Dark, Warm Paper, and Light themes. Inline illustrations open in a fullscreen pinch-and-pan viewer that returns to the same reading line. A spoiler-safe cast peek shows character notes only once their first chapter is reached, and margin notes are queued offline with retry-safe upload when sync is configured. Optional Wi-Fi content sync stays off unless a local build-time token is supplied, and a headless Godot suite checks the reader end to end.
+
+In personal use, this reader engine has powered about 735 pages across 4 illustrated volumes (40 chapters and 160 full-page plates).
 
 </details>
 
